@@ -15,9 +15,9 @@ class Application : Application(), KoinComponent {
             androidContext(androidContext = this@Application)
             modules(
                 listOf(
-                    ViewModelModule,
-                    DataModule,
-                    DomainModule
+                    ViewModelModule.module,
+                    DataModule.module,
+                    DomainModule.module
                 )
             )
         }

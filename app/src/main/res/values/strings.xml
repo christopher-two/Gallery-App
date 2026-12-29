@@ -1,3 +1,21 @@
 <resources>
     <string name="app_name">Gallery</string>
+    <string name="gallery_title">Galería</string>
+    <plurals name="gallery_photo_count">
+        <item quantity="one">%1$d foto</item>
+        <item quantity="other">%1$d fotos</item>
+    </plurals>
+    <string name="gallery_empty_title">Aún no hay fotos</string>
+    <string name="gallery_empty_message">Las fotos que guardes en tu dispositivo aparecerán aquí.</string>
+    <string name="gallery_error_title">No se pudieron cargar las fotos</string>
+    <string name="gallery_error_message">Comprueba que la aplicación tenga acceso a las fotos de tu dispositivo e inténtalo de nuevo.</string>
+    <string name="gallery_retry">Reintentar</string>
+    <string name="permission_title">Acceso a tus fotos</string>
+    <string name="permission_message">Permite el acceso para mostrar las fotos guardadas en tu dispositivo. Tus fotos nunca salen del dispositivo.</string>
+    <string name="permission_denied_message">El acceso a las fotos está desactivado. Puedes activarlo desde los ajustes de la aplicación.</string>
+    <string name="permission_allow">Permitir acceso</string>
+    <string name="permission_open_settings">Abrir ajustes</string>
+    <string name="permission_partial_access">Mostrando solo las fotos seleccionadas</string>
+    <string name="permission_manage_access">Administrar</string>
+    <string name="photo_content_description">Foto %1$d</string>
 </resources>

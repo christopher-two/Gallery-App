@@ -9,8 +9,8 @@ import androidx.compose.material3.MaterialTheme.colorScheme
 import androidx.compose.material3.Surface
 import androidx.compose.ui.Modifier
 import androidx.navigation.compose.rememberNavController
-import org.christophertwo.gallery.presentation.navigation.Navigation
-import org.christophertwo.gallery.presentation.theme.GalleryTheme
+import org.christophertwo.gallery.core.navigation.Navigation
+import org.christophertwo.gallery.core.ui.theme.GalleryTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
